@@ -1,0 +1,15 @@
+2026-05-25 12:28:11 | To: sevgitelli41@gmail.com | Subject: arıza | Status: FAILED
+2026-05-25 12:29:39 | To: sevgitelli41@gmail.com | Subject: arıza | Status: FAILED
+2026-05-25 13:01:00 | SMTP HATA: Port 465 Komut Hatası: 'QUIT' -> Yanıt: 250 2.0.0 OK  1779706860 a640c23a62f3a-be1d4678920sm38476666b.31 - gsmtp
+2026-05-25 13:01:02 | SMTP HATA: Port 587 Komut Hatası: 'QUIT' -> Yanıt: 250 2.0.0 OK  1779706862 a640c23a62f3a-bddc264da1fsm380095866b.3 - gsmtp
+2026-05-25 13:01:02 | To: fbzahurfr@gmail.com | Subject: arıza | Status: FAILED
+2026-05-25 13:01:07 | SMTP HATA: Port 465 Komut Hatası: 'QUIT' -> Yanıt: 250 2.0.0 OK  1779706867 4fb4d7f45d1cf-688baf1f0afsm3823550a12.17 - gsmtp
+2026-05-25 13:01:10 | SMTP HATA: Port 587 Komut Hatası: 'QUIT' -> Yanıt: 250 2.0.0 OK  1779706870 a640c23a62f3a-bddc264e419sm379952566b.12 - gsmtp
+2026-05-25 13:01:10 | To: fbzahurfr@gmail.com | Subject: arıza | Status: FAILED
+2026-05-25 13:05:52 | SMTP HATA: Port 465 Komut Hatası: 'QUIT' -> Yanıt: 250 2.0.0 OK  1779707152 a640c23a62f3a-bddc62d770csm382921566b.49 - gsmtp
+2026-05-25 13:05:54 | SMTP HATA: Port 587 Komut Hatası: 'QUIT' -> Yanıt: 250 2.0.0 OK  1779707154 a640c23a62f3a-bddc68e0ad1sm383381366b.60 - gsmtp
+2026-05-25 13:05:54 | To: fbzahurfr@gmail.com | Subject: arıza | Status: FAILED
+2026-05-25 13:10:25 | To: fbzahurfr@gmail.com | Subject: Temizlik | Status: SENT (SUCCESS)
+2026-05-26 16:33:38 | To: sevgitelli41@gmail.com | Subject: arıza | Status: SENT (SUCCESS)
+2026-06-14 16:02:01 | To: sevgitelli41@gmail.com | Subject: arıza | Status: SENT (SUCCESS)
+2026-06-14 16:20:55 | To: sevgitelli41@gmail.com | Subject: arıza | Status: SENT (SUCCESS)

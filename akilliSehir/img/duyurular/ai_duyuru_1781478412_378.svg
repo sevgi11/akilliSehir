@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+    <defs>
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#7c3aed" />
+            <stop offset="100%" stop-color="#1e3a8a" />
+        </linearGradient>
+        <linearGradient id="overlayGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+            <stop offset="0%" stop-color="#0f172a" stop-opacity="0.9" />
+            <stop offset="50%" stop-color="#0f172a" stop-opacity="0.35" />
+            <stop offset="100%" stop-color="#0f172a" stop-opacity="0.0" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Arka Plan Degradesi -->
+    <rect width="800" height="400" fill="url(#bgGrad)" />
+    
+    <!-- Modern Geometrik Şekiller (Derinlik ve Kurumsallık Hissi) -->
+    <circle cx="100" cy="100" r="280" fill="#ffffff" opacity="0.06" />
+    <circle cx="720" cy="320" r="200" fill="#ffffff" opacity="0.05" />
+    <path d="M-100,320 Q150,180 400,340 T900,300 L900,400 L-100,400 Z" fill="#ffffff" opacity="0.04" />
+    
+    <!-- İskenderun Körfezi / Deniz Temalı Dalga Çizgisi -->
+    <path d="M 50,25 C 250,45 550,5 750,25" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.2" stroke-dasharray="12 6" />
+    
+    <!-- Kategoriye Özel Vektör İkon Kompozisyonu -->
+    <g transform="translate(0, -10)">
+        
+                <!-- Kültürel Etkinlik İkonu (Modern Megafon / Duyuru) -->
+                <ellipse cx="400" cy="230" rx="60" ry="10" fill="#0f172a" opacity="0.3"/>
+                <path d="M 350,180 L 410,140 L 410,210 L 350,170 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+                <path d="M 410,140 C 425,140 440,155 440,175 C 440,195 425,210 410,210 Z" fill="#7c3aed"/>
+                <!-- Sap kısmı -->
+                <rect x="365" y="175" width="15" height="45" rx="5" fill="#ffffff" transform="rotate(-15 365 175)" stroke="#e2e8f0" stroke-width="2"/>
+                <!-- Ses Dalgaları -->
+                <path d="M 455,150 A 35,35 0 0,1 455,200" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+                <path d="M 468,140 A 55,55 0 0,1 468,210" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+            
+    </g>
+    
+    <!-- Metin Okunabilirliği için Alt Gölge Overlay -->
+    <rect y="200" width="800" height="200" fill="url(#overlayGrad)" />
+    
+    <!-- İskenderun Belediyesi Kurumsal Logosu (Gemi Figürlü Vektör) -->
+    <g transform="translate(50, 45)">
+        <path d="M 0,14 L 30,14 L 36,0 L 6,0 Z M 10,0 L 10,-10 L 22,-5 L 10,-2 Z" fill="#ffffff" opacity="0.9" />
+        <text x="48" y="10" font-family="'Roboto', 'Inter', sans-serif" font-size="15" font-weight="700" fill="#ffffff" letter-spacing="2">İSKENDERUN BELEDİYESİ</text>
+        <text x="48" y="26" font-family="'Roboto', 'Inter', sans-serif" font-size="10" font-weight="500" fill="#a5f3fc" letter-spacing="1" opacity="0.8">RESMİ DUYURU BÜLTENİ</text>
+    </g>
+    
+    <!-- Dinamik Metin Katmanları (Duyuru Kategorisi ve Gerçek Başlık) -->
+    <text x="50" y="305" font-family="'Roboto', 'Inter', sans-serif" font-size="13" font-weight="700" fill="#a5f3fc" letter-spacing="2">Etkinlik</text>
+    <text x="50" y="348" font-family="'Roboto', 'Inter', sans-serif" font-size="28" font-weight="700" fill="#ffffff">Manifest Konseri</text>
+</svg>
